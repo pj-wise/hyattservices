@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-serif, Georgia, serif;
+
+  --color-ink-950: #06131f;
+  --color-ink-900: #0b2033;
+  --color-ink-800: #14304a;
+  --color-ink-700: #27465f;
+  --color-ink-600: #45627a;
+  --color-ink-500: #647d93;
+  --color-ink-300: #b3c2cf;
+  --color-ink-200: #d6dfe7;
+  --color-ink-100: #e8eef3;
+
+  --color-glass-50: #f0f9fe;
+  --color-glass-100: #def1fb;
+  --color-glass-200: #bfe3f6;
+  --color-glass-300: #8ccfee;
+  --color-glass-500: #1d9bd6;
+  --color-glass-600: #1281b9;
+  --color-glass-700: #0e6694;
+
+  --color-paper: #f5f8fa;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink-900);
+}
+
+::selection {
+  background: var(--color-glass-200);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-glass-600);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 76rem;
+  padding-inline: 1.25rem;
+  @media (min-width: 640px) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-glass-700);
+}
+
+@utility h-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
